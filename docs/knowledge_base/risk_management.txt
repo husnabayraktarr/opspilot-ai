@@ -1,0 +1,18 @@
+DOCUMENT ID: RISK-001
+TITLE: Supply Chain Risk Management Policy
+SOURCE: Synthetic company policy
+
+CRITICAL inventory risks must be escalated immediately
+to the supply chain director.
+
+HIGH inventory risks must be reviewed by the inventory
+manager within 24 hours.
+
+MEDIUM inventory risks must be reviewed within
+three business days.
+
+LOW inventory risks require routine monitoring.
+
+Expedited shipping and warehouse transfers should
+be evaluated when normal replenishment cannot prevent
+a projected stockout.

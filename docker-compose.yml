@@ -1,0 +1,45 @@
+
+services:
+
+  api:
+    image: opspilot-ai:1.0
+    container_name: opspilot-api
+
+    ports:
+      - "127.0.0.1:8001:8000"
+
+    environment:
+      MLFLOW_TRACKING_URI: http://host.docker.internal:5000
+      OLLAMA_HOST: http://host.docker.internal:11434
+
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+
+    restart: unless-stopped
+
+  dashboard:
+    image: opspilot-ai:1.0
+    container_name: opspilot-dashboard
+
+    command:
+      - python
+      - -m
+      - streamlit
+      - run
+      - app/dashboard.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+
+    ports:
+      - "127.0.0.1:8511:8501"
+
+    environment:
+      MLFLOW_TRACKING_URI: http://host.docker.internal:5000
+      OLLAMA_HOST: http://host.docker.internal:11434
+
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+
+    restart: unless-stopped

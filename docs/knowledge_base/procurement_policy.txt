@@ -1,0 +1,16 @@
+DOCUMENT ID: PROC-001
+TITLE: Procurement and Purchase Order Policy
+SOURCE: Synthetic company policy
+
+Purchase orders with a total value exceeding BRL 10,000
+require approval from the procurement manager.
+
+Purchase orders exceeding BRL 50,000 require additional
+approval from the finance director.
+
+All replenishment requests must include the recommended
+order quantity, estimated cost, business justification
+and expected delivery date.
+
+AI-generated recommendations are advisory only.
+The AI assistant cannot authorize or execute purchases.

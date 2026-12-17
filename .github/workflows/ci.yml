@@ -1,0 +1,40 @@
+
+name: OpsPilot AI CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t opspilot-ai:ci .
+
+      - name: Validate Python source
+        run: |
+          docker run --rm opspilot-ai:ci \
+            python -m compileall -q src app tests
+
+      - name: Verify core dependencies
+        run: |
+          docker run --rm opspilot-ai:ci \
+            python -c "import fastapi, streamlit, duckdb, pandas, numpy, sklearn, mlflow, chromadb, ollama"
+
+      - name: Run unit tests
+        run: |
+          docker run --rm opspilot-ai:ci \
+            python -m pytest \
+            tests/test_policy_engine.py \
+            tests/test_retraining_pipeline.py \
+            -q

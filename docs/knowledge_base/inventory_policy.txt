@@ -1,0 +1,17 @@
+DOCUMENT ID: INV-001
+TITLE: Inventory Management Policy
+SOURCE: Synthetic company policy
+
+Inventory managers must monitor projected demand,
+available inventory and supplier lead times.
+
+A replenishment request must be initiated when available
+inventory falls below the reorder point.
+
+The minimum safety stock for the Health and Beauty
+category is 100 units.
+
+Inventory forecasts must be treated as estimates
+rather than guaranteed future demand.
+
+Inventory managers must review demand forecasts weekly.

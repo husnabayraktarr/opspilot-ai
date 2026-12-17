@@ -1,0 +1,16 @@
+DOCUMENT ID: SUP-001
+TITLE: Health and Beauty Supplier Agreement
+SOURCE: Synthetic supplier contract
+
+The standard supplier lead time is 14 calendar days.
+
+Expedited delivery may reduce lead time to 7 calendar
+days, subject to supplier confirmation.
+
+Expedited orders incur an additional 15 percent
+surcharge on the merchandise order value.
+
+The minimum replenishment order quantity is 100 units.
+
+Supplier availability must be confirmed before
+finalizing a purchase order.

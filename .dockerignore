@@ -1,0 +1,17 @@
+
+.venv/
+.git/
+.vscode/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+data/
+reports/
+mlartifacts/
+mlruns/
+mlflow.db*
+inference_debug.txt
